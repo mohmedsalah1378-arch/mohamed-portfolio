@@ -231,9 +231,8 @@ function App() {
                   width: '100%',
                   height: '100%',
                   objectFit: 'cover',
-                  objectPosition: 'center 45%',
-                  transform: 'scale(1.45)',
-                  borderRadius: 'inherit',
+                  objectPosition: 'center 35%',
+                  transform: 'scale(2.1)',
                   display: 'block'
                 }}
               />
