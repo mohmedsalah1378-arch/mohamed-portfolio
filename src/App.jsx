@@ -223,7 +223,7 @@ function App() {
 
           <div className="portrait-card">
 
-            <div className="avatar">
+            <div className="avatar" style={{ overflow: 'hidden' }}>
               <img
                 src="/profile.webp"
                 alt="Mohamed Salah"
@@ -231,7 +231,8 @@ function App() {
                   width: '100%',
                   height: '100%',
                   objectFit: 'cover',
-                  objectPosition: 'center 35%',
+                  objectPosition: 'center 45%',
+                  transform: 'scale(1.45)',
                   borderRadius: 'inherit',
                   display: 'block'
                 }}
