@@ -175,90 +175,73 @@ function App() {
         </button>
 
       </nav>
+      
 
-      {/* Hero */}
-      <section className="hero wrap" id="home">
-
-        <div className="hero-copy reveal">
-
-          <div className="eyebrow">
-            <span className="pulse" />
-            {t.available}
-          </div>
-
-          <p className="greeting">{t.hello}</p>
-
-          <h1>{t.name}</h1>
-
-          <p className="role">{t.role}</p>
-
-          <p className="intro">{t.intro}</p>
-
-          <div className="hero-actions">
-
-            <a
-              className="button primary"
-              href="mailto:01092193799.mohamed@gmail.com"
-            >
-              {t.connect}
-              <Icon name="arrow" />
-            </a>
-
-            <a
-              className="button ghost"
-              href="https://github.com/mohmedsalah1378-arch"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Icon name="github" />
-              GitHub
-            </a>
-
-          </div>
-
+    {/* Hero */}
+    <section className="hero wrap" id="home">
+      <div className="hero-copy reveal">
+        <div className="eyebrow">
+          <span className="pulse" />
+          {t.available}
         </div>
 
-        {/* Hero Art - Profile Image */}
-        <div className="hero-art reveal delay-one" aria-hidden="true">
+        <p className="greeting">{t.hello}</p>
+        <h1>{t.name}</h1>
+        <p className="role">{t.role}</p>
+        <p className="intro">{t.intro}</p>
 
-          <div className="portrait-card">
+        <div className="hero-actions">
+          <a
+            className="button primary"
+            href="mailto:01092193799.mohamed@gmail.com"
+          >
+            {t.connect}
+            <Icon name="arrow" />
+          </a>
 
-            <div className="avatar" style={{ overflow: 'hidden' }}>
-              <img
-                src="/profile.webp"
-                alt="Mohamed Salah"
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  objectFit: 'cover',
-                  objectPosition: 'center 35%',
-                  transform: 'scale(2.1)',
-                  display: 'block'
-                }}
-              />
-            </div>
+          <a
+            className="button ghost"
+            href="https://github.com/mohmedsalah1378-arch"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Icon name="github" />
+            GitHub
+          </a>
+        </div>
+      </div>
 
-            <div className="orbit orbit-a" />
-            <div className="orbit orbit-b" />
-
-            <div className="floating-card code-card">
-              <span>const</span> future = <b>'bright'</b>;
-            </div>
-
-            <div className="floating-card location-card">
-              Zagazig, EG <span>✦</span>
-            </div>
-
+      {/* Circular Profile Image */}
+      <div className="hero-art reveal delay-one">
+        <div className="portrait-card">
+          <div className="avatar">
+            <img
+              src="/profile.webp"
+              alt="Mohamed Salah"
+              loading="eager"
+            />
           </div>
 
+          <div className="orbit orbit-a" />
+          <div className="orbit orbit-b" />
+
+          <div className="floating-card code-card">
+            <span>const</span> future = <b>{"'bright'"}</b>;
+          </div>
+
+          <div className="floating-card location-card">
+            Zagazig, EG <span>✦</span>
+          </div>
         </div>
+      </div>
 
-        <a href="#about" className="scroll-cue">
-          <span />
-          <small>{t.scroll}</small>
-        </a>
+      <a href="#about" className="scroll-cue">
+        <span />
+        <small>{t.scroll}</small>
+      </a>
+    </section>
+  
 
-      </section>
 
       {/* About */}
       <section className="section wrap" id="about">
